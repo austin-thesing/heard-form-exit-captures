@@ -1,0 +1,7 @@
+name = "hubspot-form-abandonment"
+main = "src/index.ts"
+compatibility_date = "2024-11-27"
+
+[env.production]
+name = "hubspot-form-abandonment"
+

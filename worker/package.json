@@ -1,0 +1,23 @@
+{
+  "name": "hubspot-form-abandonment-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker to capture abandoned HubSpot form submissions",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "hubspot",
+    "form-abandonment",
+    "cloudflare-worker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241127.0",
+    "typescript": "^5.6.3",
+    "wrangler": "^3.78.0"
+  }
+}
+
